@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Not found</title>
+<meta name="robots" content="noindex">
+<script>
+  var p = location.pathname;
+  if (p.indexOf("/steady/") === 0 || p === "/steady") {
+    location.replace("https://steady-hq.github.io" + (p === "/steady" ? "/steady/" : p) + location.search + location.hash);
+  }
+</script>
+</head>
+<body>
+<p>Page not found. Steady lives at <a href="https://steady-hq.github.io/steady/">steady-hq.github.io/steady</a>.</p>
+</body>
+</html>
